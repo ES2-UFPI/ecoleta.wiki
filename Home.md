@@ -1,1 +1,1 @@
-Welcome to the ecoleta wiki!
+Bem vindo a Wiki do Ecoleta!
