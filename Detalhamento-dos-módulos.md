@@ -11,3 +11,28 @@
 
 # Camada de Dados
 * Essa camada é responsável por persistir os dados em um banco e gerenciá-los. Sua estrutura se assemelha a camada de negócio, onde possui relacionamentos diretos e/ou indiretos com cada entidade do sistema.
+
+# Padrões de Projeto
+Na camada de Visualização será utilizado o padrão de projeto comportamental **State**, que altera o comportamento da interface a partir das mudanças entre camadas ou entre usuários da aplicação. Esse padrão é nativo no framework React. Na camada de Negócio será utilizado o **Facade**, que forcenerá uma interface unificada para um conjunto de interfaces em um subsistema. Esse padrão é nativo no framework Laravel.
+
+# Detalhes da implementação
+## Diagrama da Camada de Visualização
+A camada de visualização possui três partes, que são: 
+1. Cliente:
+2. Empresa: 
+3. Gestor: 
+
+### Cliente
+![](https://user-images.githubusercontent.com/23065588/158378297-980a8bd5-d77f-4327-9b02-2feb834b1f93.png)
+
+### Empresa
+![](https://user-images.githubusercontent.com/23065588/158378280-295226f4-7f8c-4251-a1e0-cc90e59836d1.png)
+
+### Gestor
+![](https://user-images.githubusercontent.com/23065588/158378249-626fa680-9d9b-4ad9-98f6-97d297e25397.png)
+
+## Diagrama da Camada de Negócio
+![](https://user-images.githubusercontent.com/23065588/158378751-eaa16fb7-ecaf-49fe-9177-f691a0c12d93.png)
+
+## Diagrama da Camada de Dados
+![](https://user-images.githubusercontent.com/23065588/158378652-6fa9171e-525b-45c2-99bb-7737cb624c0a.png)
