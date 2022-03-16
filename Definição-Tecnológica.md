@@ -1,1 +1,6 @@
-Definição Tecnológica
+# Definição Tecnológica
+Nossa proposta é desenvolver a aplicação para que funcione somente em ambiente mobile, devido a praticidade que o usuário precisa ter para encontrar pontos de coleta, descarte, cadastro de pontos e gestão de empresas de reciclagem.
+
+Para isso, decidimos utilizar React Native como framework para a construção da aplicação mobile. Esse framework torna o trabalho de construção da aplicação mais otimizada e organizada devido aos padrões que o framework aplica por padrão. Algumas bibliotecas serão usadas na aplicação. A ferramenta create-react-app será usada para automatizar a criação de uma aplicação React. Webpack que fará o gerenciamento de dependências da aplicação, ESLINT, que faz a análise do código e aponta erros e o Babel, que traduz o código para que seja reconhecido e compatível em ambientes diferentes.
+
+Juntamente a isso, nossa proposta é construir em paralelo uma API de toda a regra de negócio. Isso possibilitará que o projeto seja utilizado em ambientes diferentes (mobile, web e desktop) e principalmente possa consumir e/ou disponibilizar serviços de terceiros. A API será construida com a linguagem PHP, utilizando inteiramente o framework Laravel. Esse framework, assim como o React, possui bastante robustez por possuir em sua base uma série de padrões pré-definidas.
