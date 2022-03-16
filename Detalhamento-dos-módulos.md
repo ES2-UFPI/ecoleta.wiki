@@ -44,5 +44,7 @@ Essa parte do gestor apresenta seus principais componentes, que são Home, Profi
 ## Diagrama da Camada de Negócio
 ![](https://user-images.githubusercontent.com/23065588/158378751-eaa16fb7-ecaf-49fe-9177-f691a0c12d93.png)
 
+Essa camada é composta de 8 unidades básicas: User, State, City, Region, Point, Item, Disposal Bag e Rescue. Cada uma delas implementa todas as funções associadas aos casos de uso que as próprias apresentam. Um exemplo, a unidade User fornece uma função chamada addUser, que por sua vez é usada em uma página para criação de um novo usuário no sistema. Esse novo usuário por consequência é salvo no banco de dados. Observe que essas unidades são objetos na aplicação, que são todas implementadas por intermédio de orientação a objetos na API.
+
 ## Diagrama da Camada de Dados
 ![](https://user-images.githubusercontent.com/23065588/158378652-6fa9171e-525b-45c2-99bb-7737cb624c0a.png)
