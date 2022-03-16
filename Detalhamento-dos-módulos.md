@@ -18,18 +18,28 @@ Na camada de Visualização será utilizado o padrão de projeto comportamental 
 # Detalhes da implementação
 ## Diagrama da Camada de Visualização
 A camada de visualização possui três partes, que são: 
-1. Cliente:
-2. Empresa: 
-3. Gestor: 
+1. Cliente;
+2. Empresa; 
+3. Gestor.
+
+Essa separação foi planejada para apresentar as principais telas que cada usuário no sistema poderá interagir. Todas são implementadas por componentes do framework React. Alguns dos componentes serão comuns a todos os usuários, por isso não serão necessariamente atribuidos a uma determinada parte da camada.
+
+Obs: as setas usadas servem para apontar que um componente possui o outro, pois a montagem dos componentes será feita de uma forma que um componente seja o pai de outros componentes, fazendo então a composição completa das telas.
 
 ### Cliente
-![](https://user-images.githubusercontent.com/23065588/158378297-980a8bd5-d77f-4327-9b02-2feb834b1f93.png)
+![visualizacao do cliente](https://user-images.githubusercontent.com/23065588/158703635-2c906449-42cc-4145-a4a0-0d3c3432713b.png)
+
+Essa parte do cliente apresenta os principais componentes do cliente, que são Home, Profile, SearchBar e SearchBarResult. SearchBar e Profile estão contidas em Home, pois para chegar nessas telas é necessário o intermédio da Home. Já a SearchBarResult só é acessada após o uso da SearchBar, ou seja, depois de realizar uma busca.
 
 ### Empresa
-![](https://user-images.githubusercontent.com/23065588/158378280-295226f4-7f8c-4251-a1e0-cc90e59836d1.png)
+![visualizacao da empresa](https://user-images.githubusercontent.com/23065588/158703766-771306a5-d13d-4a2e-93e0-115e7d4156cf.png)
+
+Essa camada da empresa apresenta seus principais componentes, que são Home, Profile, DisposalBag e Rescue. Qualquer componente necessida da Home para ser acessada.
 
 ### Gestor
-![](https://user-images.githubusercontent.com/23065588/158378249-626fa680-9d9b-4ad9-98f6-97d297e25397.png)
+![visualizacao do gestor](https://user-images.githubusercontent.com/23065588/158704292-2d194b91-d153-47d1-a8c8-f4ca1fff0589.png)
+
+Essa parte do gestor apresenta seus principais componentes, que são Home, Profile, DisposalBag, DisposalBagList, Region, Point, Item e suas Lists. Vemos novamente que Home contém todos os componentes principais, como Profile, DisposalBag, Region, Point e Item. Já eles possuem componentes filhos específicos que só podem ser acessados através deles, que são DisposalBagList e as Lists de Region, Point e Item.
 
 ## Diagrama da Camada de Negócio
 ![](https://user-images.githubusercontent.com/23065588/158378751-eaa16fb7-ecaf-49fe-9177-f691a0c12d93.png)
