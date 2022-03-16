@@ -48,3 +48,5 @@ Essa camada é composta de 8 unidades básicas: User, State, City, Region, Point
 
 ## Diagrama da Camada de Dados
 ![](https://user-images.githubusercontent.com/23065588/158378652-6fa9171e-525b-45c2-99bb-7737cb624c0a.png)
+
+A camada de Dados é implementada em um SGBD e usada em conjunto com as classes da camada de negócio. Essa camada é responsável por toda comunicação entre o banco de dados e a camada de negócio.
