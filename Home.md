@@ -7,4 +7,6 @@
 
 >[Diagrama de implantação](https://github.com/ES2-UFPI/ecoleta/wiki/Diagrama-de-implanta%C3%A7%C3%A3o)
 
+>[Tutoriais](https://github.com/ES2-UFPI/ecoleta/wiki/Tutoriais)
+
 >[Visão Geral](https://github.com/ES2-UFPI/ecoleta/wiki/Vis%C3%A3o-geral)
