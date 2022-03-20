@@ -45,6 +45,8 @@ Para testar, basta executar:
 composer
 ```
 
+A instalação do MySQL é bem simples. Basta acessar o site oficial do MySQL e ir na aba Downloads. [Clique aqui para acessar a página.](https://dev.mysql.com/downloads/installer/)
+
 ## 2. Instalação e inicialização do framework Laravel
 * Laravel
 
