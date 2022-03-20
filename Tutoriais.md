@@ -19,12 +19,24 @@ Para instalar o Composer é necessário seguir alguns passos, diferenciando do s
 A instalação no ubuntu os passos são:
 ```
 sudo apt update
+```
+```
 sudo apt install php-cli unzip
+```
+```
 cd ~
 curl -sS https://getcomposer.org/installer -o composer-setup.php
+```
+```
 HASH=`curl -sS https://composer.github.io/installer.sig`
+```
+```
 echo $HASH
+```
+```
 php -r "if (hash_file('SHA384', 'composer-setup.php') === '$HASH') { echo 'Installer verified'; } else { echo 'Installer corrupt'; unlink('composer-setup.php'); } echo PHP_EOL;"
+```
+```
 sudo php composer-setup.php --install-dir=/usr/local/bin --filename=composer
 ```
 
@@ -35,6 +47,12 @@ composer
 
 ## 2. Instalação e inicialização do framework Laravel
 * Laravel
+
+A instalação do Laravel se dá através do Composer. [Segue o link para instalação.](https://laravel.com/docs/9.x#installation-via-composer)
+Em suma, o único commando necessário será:
+```
+composer create-project laravel/laravel example-app
+```
 
 ## 3. Instalação e inicialização do framework React
 * React
