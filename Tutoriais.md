@@ -49,7 +49,8 @@ composer
 * Laravel
 
 A instalação do Laravel se dá através do Composer. [Segue o link para instalação.](https://laravel.com/docs/9.x#installation-via-composer)
-Em suma, o único commando necessário será:
+
+Em suma, o único comando necessário será:
 ```
 composer create-project laravel/laravel example-app
 ```
@@ -59,6 +60,61 @@ composer create-project laravel/laravel example-app
 
 ## 4. Configuração de workflow no github para uso conjunto com um servidor compartilhado
 * Workflow github e Servidores
+O workflow no github serve para executar tarefas no projeto logo após submetê-lo no repositório do github. Usaremos isso para executar os testes unitários e para sincronizar os arquivos com o servidor que utilizaremos no projeto.
+
+O uso do workflow do github se dá através de uma configuração dentro do projeto. Para usá-lo basta criar uma pasta chamada `.github` na raíz do projeto, e dentro dela criar outra pasta chamada `.workflow`.
+
+Após a criação dessas pastas, basta criar um arquivo com o nome das branchs que irão executar o workflow. No exemplo, criaremos o arquivo `master.yml` com o seguinte código:
+```
+name: Execução de testes unitários e deploy para produção
+
+on: 
+  pull_request:
+    branches: [master]
+
+jobs:
+  web-deploy:
+    name: 🎉 Test and Deploy for Pull Request to Master
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v2
+    - uses: shivammathur/setup-php@15c43e89cdef867065b0213be354c2841860869e
+      with:
+        php-version: '7.4.13'
+    - name: Copy ENV for CI
+      run: php -r "file_exists('.env') || copy('.env.ci', '.env');"
+    - name: Install Dependencies
+      run: composer install -q --no-ansi --no-interaction --no-scripts --no-suggest --no-progress --prefer-dist
+    - name: Directory Permissions
+      run: chmod -R 777 storage bootstrap/cache
+    - name: Create DB and schemas
+      run: touch database/database.sqlite
+    - name: Generate key
+      run: php artisan key:generate
+    - name: Execute tests (Unit and Feature tests) via PHPUnit
+      run: vendor/bin/phpunit
+    
+    - name: Copy ENV for ENV-PRODUCTION
+      run: php -r "copy('.env_production.ci', '.env');"
+    - name: Generate key
+      run: php artisan key:generate
+    - name: Clear cache
+      run: php artisan cache:clear
+    - name: Clear config
+      run: php artisan config:clear
+    - name: Config storage link
+      run: php artisan storage:link
+
+    - name: 📂 Sync files
+      uses: SamKirkland/FTP-Deploy-Action@4.1.0
+      with:
+        server: ${{ secrets.ftp_host }}
+        username: ${{ secrets.ftp_user }}
+        password: ${{ secrets.ftp_password }}
+        server-dir: meucofo-api/production/
+```
+
+A maior observação nesse código é no trecho de sincronização com o servidor web, na linha `📂 Sync files`. Para executar esse passo, é necessário configurar no github, chaves secretas para fazer com que o github consiga se conectar via ftp com o servidor, atualizando então os arquivo no servidor. Para criar essas variáveis basta ir no repositório do github, acessar `settings`, na aba security acesse `secrets` e depois `Actions`. Nessa página, clique em `new repository secret` e no formulário informe um nome e insira a chave de acesso. No nosso caso, para usarmos a conexão com ftp do servidor, precisamos configurar o host_ftp, ftp_user e ftp_password. Após isso configurado, basta usar as variáveis como foi mostrado no exemplo acima.
 
 ## 5. Uso de API's de terceiros
 * API de Mapas
