@@ -59,6 +59,7 @@ composer create-project laravel/laravel example-app
 
 ## 3. Instalação e inicialização do framework React Native com Expo
 * React Native com Expo
+
 React é uma biblioteca Javascript apresentada pelo Meta (antigo Facebook) open source. Ela é usada por grandes empresas hoje em dia. React faz com que a criação de UIs interativas seja uma tarefa fácil. Ele trabalha com o conceito de views, que são usadas para cada estado na aplicação, e o React atualiza e renderiza de forma eficiente apenas os componentes necessários na medida em que os dados mudam.
 
 Para instalar, [acesse o link a seguir.](https://pt-br.reactjs.org/docs/create-a-new-react-app.html). É necessário ter o nodejs instalado na máquina. Com isso feito, basta executar os comando abaixo, dentro do diretório que você quiser inicializar:
