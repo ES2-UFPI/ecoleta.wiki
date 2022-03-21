@@ -57,8 +57,8 @@ Em suma, o único comando necessário será:
 composer create-project laravel/laravel example-app
 ```
 
-## 3. Instalação e inicialização do framework React
-* React
+## 3. Instalação e inicialização do framework React Native com Expo
+* React Native com Expo
 
 ## 4. Configuração de workflow no github para uso conjunto com um servidor compartilhado
 * Workflow github e Servidores
