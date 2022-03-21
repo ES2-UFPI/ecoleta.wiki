@@ -73,7 +73,7 @@ npm start
 
 Após isso, faremos o passo a passo do tutorial da Rocketseat sobre instalação do React Native. [Segue o link para o tutorial.](https://react-native.rocketseat.dev/)
 
-Em adicional, utilizaremos o Expo. 
+Em adicional, utilizaremos o Expo. Expo é um framework e uma plataforma para aplicações React universais. É um conjunto de ferramentas e serviços construídos em torno de plataformas nativas e React Native que ajudam você a desenvolver, construir, implantar e iterar rapidamente em aplicativos iOS, Android e web a partir da mesma base de código JavaScript/TypeScript.
 1. Passo 1: [Segue o link para o tutorial de instalação.](https://docs.expo.dev/get-started/installation/)
 2. Passo 2: [Segue o link para inicialização de um projeto.](https://docs.expo.dev/get-started/create-a-new-app/)
 
