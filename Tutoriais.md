@@ -73,6 +73,10 @@ npm start
 
 Após isso, faremos o passo a passo do tutorial da Rocketseat sobre instalação do React Native. [Segue o link para o tutorial.](https://react-native.rocketseat.dev/)
 
+Em adicional, utilizaremos o Expo. 
+1. Passo 1: [Segue o link para o tutorial de instalação.](https://docs.expo.dev/get-started/installation/)
+2. Passo 2: [Segue o link para inicialização de um projeto.](https://docs.expo.dev/get-started/create-a-new-app/)
+
 ## 4. Configuração de workflow no github para uso conjunto com um servidor compartilhado
 * Workflow github e Servidores
 O workflow no github serve para executar tarefas no projeto logo após submetê-lo no repositório do github. Usaremos isso para executar os testes unitários e para sincronizar os arquivos com o servidor que utilizaremos no projeto.
