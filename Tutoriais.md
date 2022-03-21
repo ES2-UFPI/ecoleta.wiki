@@ -69,6 +69,8 @@ cd my-app
 npm start
 ```
 
+Após isso, faremos o passo a passo do tutorial da Rocketseat sobre instalação do React Native. [Segue o link para o tutorial.](https://react-native.rocketseat.dev/)
+
 ## 4. Configuração de workflow no github para uso conjunto com um servidor compartilhado
 * Workflow github e Servidores
 O workflow no github serve para executar tarefas no projeto logo após submetê-lo no repositório do github. Usaremos isso para executar os testes unitários e para sincronizar os arquivos com o servidor que utilizaremos no projeto.
