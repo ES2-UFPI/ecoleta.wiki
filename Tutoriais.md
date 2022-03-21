@@ -2,6 +2,8 @@
 
 Nessa página apresentamos as principais configurações iniciais para o uso nesse projeto.
 
+[Veja nesse link os vídeos tutoriais gravados para ajudar no processo.](https://drive.google.com/drive/folders/1uJN_TXrSHlJrW2_WbGEy031yxkzfHvOk?usp=sharing)
+
 ## 1. Instalação das ferramentas necessárias
 * PHP, NodeJS, Composer e MySQL
 
