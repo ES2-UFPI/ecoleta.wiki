@@ -1,23 +1,23 @@
 # Planejamento das Iterações
 
-## Histórico de revisões
+# Histórico de revisões
 
 Data | Versão | Descrição | Ator
 --- | --- | --- | ---
-22/03/2022 | 0.1 | Sprint 1 | [Filipe Sampaio](https://github.com/filipeas)
+22/03/2022 | 0.1.1 | Sprint 1 | [Filipe Sampaio](https://github.com/filipeas)
 
-## 1º Iteração
-* Informações do Sprint
+# 1º Iteração
+## Informações do Sprint
 
 Descrição | Valor
 --- | ---
 Data de Início | 24/03/2022
 Data de Término | 05/04/2022
-Total de Pontos | 10
+Total de Pontos | 21
 Duração | 12 dias
 Líder | [Filipe Sampaio](https://github.com/filipeas)
 
-* Papéis
+## Papéis
 
 Papel | Nome
 --- | ---
@@ -27,7 +27,38 @@ Desenvolvedor e Avaliador | [Filipe Sampaio](https://github.com/filipeas)
 Desenvolvedor | [Leonidas Abreu](https://github.com/leonidasabreu16)
 Desenvolvedor e Avaliador | [Pedro Marques](https://github.com/pedromarquex)
 
-* História planejada para o Sprint
+## História planejada para o Sprint
 
-Backlog Item | Atividade | Issues | Pontos | Responsável | Finalizada
---- | ---
+Backlog Item | Atividades | Issues | Pontos | Responsável | Finalizada
+--- | --- | --- | --- | --- | ---
+PB1 - regiões de atendimento | CRUD da função, criar endpoint para acessar CRUD, montar arquivo json das rotas no insomnia | [#1](), [#2](), [#3]() | 6 | [Filipe Sampaio](https://github.com/filipeas), [Carlos Menezes](https://github.com/DevUnusual), [Leonidas Abreu](https://github.com/leonidasabreu16) | 
+PB1 - regiões de atendimento | Tela para acessar CRUD da função | [#4]() | 10 | [Alan Evangelista](https://github.com/alanevangelista), [Pedro Marques](https://github.com/pedromarquex) | 
+PB11 - testes do sistema de regiões de atendimento | Testar CRUD da função | [#5]() | 5 | [Filipe Sampaio](https://github.com/filipeas) |
+
+## Avaliação do desempenho
+
+Membro | Desempenho | Avaliação
+--- | --- | ---
+[Alan Evangelista](https://github.com/alanevangelista) | Em andamento | Em andamento
+[Carlos Menezes](https://github.com/DevUnusual) | Em andamento | Em andamento
+[Filipe Sampaio](https://github.com/filipeas) | Em andamento | Em andamento
+[Leonidas Abreu](https://github.com/leonidasabreu16) | Em andamento | Em andamento
+[Pedro Marques](https://github.com/pedromarquex) | Em andamento | Em andamento
+
+## Sprint Review
+* Planejado
+1. PB1 - regiões de atendimento
+2. PB11 - testes do sistema de regiões de atendimento
+
+* Implementado
+1. Em andamento
+2. Em andamento
+
+## Sprint Retrospective
+* Problemas
+1. Em andamento
+2. Em andamento
+
+* Ações
+1. Em andamento
+2. Em andamento
