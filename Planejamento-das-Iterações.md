@@ -31,9 +31,12 @@ Desenvolvedor e Avaliador | [Pedro Marques](https://github.com/pedromarquex)
 
 Backlog Item | Atividades | Issues | Pontos | Responsável | Finalizada
 --- | --- | --- | --- | --- | ---
-PB1 - regiões de atendimento | CRUD da função, criar endpoint para acessar CRUD, montar arquivo json das rotas no insomnia | [#1](https://github.com/ES2-UFPI/ecoleta/issues/1), [#2](https://github.com/ES2-UFPI/ecoleta/issues/2), [#3](https://github.com/ES2-UFPI/ecoleta/issues/3) | 6 | [Filipe Sampaio](https://github.com/filipeas), [Carlos Menezes](https://github.com/DevUnusual), [Leonidas Abreu](https://github.com/leonidasabreu16) | 
-PB1 - regiões de atendimento | Tela para acessar CRUD da função | [#4](https://github.com/ES2-UFPI/ecoleta/issues/4) | 10 | [Alan Evangelista](https://github.com/alanevangelista), [Pedro Marques](https://github.com/pedromarquex) | 
-PB11 - testes do sistema de regiões de atendimento | Testar CRUD da função | [#5](https://github.com/ES2-UFPI/ecoleta/issues/5) | 5 | [Filipe Sampaio](https://github.com/filipeas) |
+PB1 - regiões de atendimento | CRUD da função, criar endpoint para acessar CRUD, montar arquivo json das rotas no insomnia | [#1](https://github.com/ES2-UFPI/ecoleta/issues/1), [#2](https://github.com/ES2-UFPI/ecoleta/issues/2), [#3](https://github.com/ES2-UFPI/ecoleta/issues/3) | 6 | [Filipe Sampaio](https://github.com/filipeas), [Carlos Menezes](https://github.com/DevUnusual), [Leonidas Abreu](https://github.com/leonidasabreu16), [Alan Evangelista](https://github.com/alanevangelista) | 
+PB1 - regiões de atendimento | Tela para acessar CRUD da função | [#4](https://github.com/ES2-UFPI/ecoleta/issues/4) | 10 | [Carlos Menezes](https://github.com/DevUnusual), [Pedro Marques](https://github.com/pedromarquex) | 
+PB2 - pontos de coleta | CRUD da função, criar endpoint para acessar CRUD, montar arquivo json das rotas no insomnia | [#](https://github.com/ES2-UFPI/ecoleta/issues/) | 6 | [Filipe Sampaio](https://github.com/filipeas), [Carlos Menezes](https://github.com/DevUnusual), [Leonidas Abreu](https://github.com/leonidasabreu16), [Alan Evangelista](https://github.com/alanevangelista) |
+PB2 - pontos de coleta | Tela para acessar CRUD da função | [#](https://github.com/ES2-UFPI/ecoleta/issues/) | 10 | [Carlos Menezes](https://github.com/DevUnusual), [Pedro Marques](https://github.com/pedromarquex) | 
+PB3 - itens de coleta | CRUD da função, criar endpoint para acessar CRUD, montar arquivo json das rotas no insomnia | [#](https://github.com/ES2-UFPI/ecoleta/issues/) | 6 | [Filipe Sampaio](https://github.com/filipeas), [Carlos Menezes](https://github.com/DevUnusual), [Leonidas Abreu](https://github.com/leonidasabreu16), [Alan Evangelista](https://github.com/alanevangelista) |
+PB3 - itens de coleta | Tela para acessar CRUD da função | [#](https://github.com/ES2-UFPI/ecoleta/issues/) | 10 | [Carlos Menezes](https://github.com/DevUnusual), [Pedro Marques](https://github.com/pedromarquex) | 
 
 ## Avaliação do desempenho
 
