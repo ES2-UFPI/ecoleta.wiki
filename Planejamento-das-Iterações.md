@@ -13,7 +13,7 @@ Descrição | Valor
 --- | ---
 Data de Início | 24/03/2022
 Data de Término | 05/04/2022
-Total de Pontos | 21
+Total de Pontos | 48
 Duração | 12 dias
 Líder | [Filipe Sampaio](https://github.com/filipeas)
 
