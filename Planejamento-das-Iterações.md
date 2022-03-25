@@ -51,7 +51,8 @@ Membro | Desempenho | Avaliação
 ## Sprint Review
 * Planejado
 1. PB1 - regiões de atendimento
-2. PB11 - testes do sistema de regiões de atendimento
+2. PB2 - pontos de coleta
+2. PB3 - itens de coleta
 
 * Implementado
 1. Em andamento
