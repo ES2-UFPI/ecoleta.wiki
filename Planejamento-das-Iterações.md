@@ -42,27 +42,43 @@ PB3 - itens de coleta | Tela para acessar CRUD da função | [#12](https://githu
 
 Membro | Desempenho | Avaliação
 --- | --- | ---
-[Alan Evangelista](https://github.com/alanevangelista) | Em andamento | Em andamento
-[Carlos Menezes](https://github.com/DevUnusual) | Em andamento | Em andamento
-[Filipe Sampaio](https://github.com/filipeas) | Em andamento | Em andamento
-[Leonidas Abreu](https://github.com/leonidasabreu16) | Em andamento | Em andamento
-[Pedro Marques](https://github.com/pedromarquex) | Em andamento | Em andamento
+[Alan Evangelista](https://github.com/alanevangelista) | Participou em suas atividades de codificãção e estudou sobre as tecnologias usadas | 1.1
+[Carlos Menezes](https://github.com/DevUnusual) | Participou em suas atividades de codificãção e estudou sobre as tecnologias usadas | 1.1
+[Filipe Sampaio](https://github.com/filipeas) | Participou em todas as atividades de codificação, planejou as atividades e auxiliou os demais membros nas suas atividades | 1.2
+[Leonidas Abreu](https://github.com/leonidasabreu16) | Auxiliou na definição das atividades, na lógica de relacionamento entre as entidades e estudou sobre as tecnologias usadas | 1.1
+[Pedro Marques](https://github.com/pedromarquex) | Ajudou em definir as atividades | 0.5
 
 ## Sprint Review
-* Planejado
-1. PB1 - regiões de atendimento
-2. PB2 - pontos de coleta
-2. PB3 - itens de coleta
+* O que foi planejado?
+1. estruturação da API no framework Laravel;
+2. montagem de models, controllers e seeds para cidades e estados no sistema;
+3. implementação do sistema de controle de regiões de atendimento;
+4. implementação do sistema de ponto de coleta em regiões;
+5. implementação do sistema de itens de coleta de um ponto de coleta;
+6. criação de telas para o sistema de regiões de atendimento;
+7. criação de telas para o sistema de coleta em regiões;
+8. criação de telas para o sistema de itens de um ponto de coleta;
 
-* Implementado
-1. Em andamento
-2. Em andamento
+* O que foi feito (implementado)?
+1. estruturação da API no framework Laravel;
+2. montagem de models, controllers e seeds para cidades e estados no sistema;
+3. implementação do sistema de controle de regiões de atendimento;
+4. implementação do sistema de ponto de coleta em regiões;
+5. implementação do sistema de itens de coleta de um ponto de coleta;
+
+* O que está sendo entregue?
+1. tudo o que foi planejado na tabela de reuniões, exceto as atividades #4, #8 e #12 (atividades de implementação do frontend).
+
+* O que não foi feito?
+1. telas e design do sistema de regiões de atendimento;
+2. telas e design do sistema de pontos de coleta em regiões;
+3. telas e design do sistema de itens de coleta de um ponto de coleta;
 
 ## Sprint Retrospective
 * Problemas
-1. Em andamento
-2. Em andamento
+1. Comunicação e organização de um tempo apropriado para executar as atividades.
+2. Falta de experiência em programação e utilização das ferramentas para o projeto.
 
 * Ações
-1. Em andamento
-2. Em andamento
+1. Um membro pegou atividades do outro para tentar compensar a falta de tempo. Porém isso não foi o suficiente.
+2. Estudo prático das ferramentas utilizadas no projeto.
