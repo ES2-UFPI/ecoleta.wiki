@@ -83,3 +83,4 @@ Membro | Desempenho | Avaliação
 * Ações
 1. Um membro pegou atividades do outro para tentar compensar a falta de tempo. Porém isso não foi o suficiente.
 2. Estudo prático das ferramentas utilizadas no projeto.
+3. Estudar React Native mais.
