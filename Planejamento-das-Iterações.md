@@ -78,6 +78,7 @@ Membro | Desempenho | Avaliação
 * Problemas
 1. Comunicação e organização de um tempo apropriado para executar as atividades.
 2. Falta de experiência em programação e utilização das ferramentas para o projeto.
+3. Pouco conhecimento em React Native e desenvolvimento para FrontEnd.
 
 * Ações
 1. Um membro pegou atividades do outro para tentar compensar a falta de tempo. Porém isso não foi o suficiente.
