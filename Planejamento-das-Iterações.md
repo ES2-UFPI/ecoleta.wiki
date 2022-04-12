@@ -84,3 +84,31 @@ Membro | Desempenho | Avaliação
 1. Um membro pegou atividades do outro para tentar compensar a falta de tempo. Porém isso não foi o suficiente.
 2. Estudo prático das ferramentas utilizadas no projeto.
 3. Estudar React Native mais.
+
+
+# 2º Iteração
+## Informações do Sprint
+
+Descrição | Valor
+--- | ---
+Data de Início | xx/xx/xxxx
+Data de Término | xx/xx/xxxx
+Total de Pontos | xx
+Duração | xx dias
+Líder | A definir
+
+## Papéis
+
+Papel | Nome
+--- | ---
+Desenvolvedor | [Alan Evangelista](https://github.com/alanevangelista)
+Desenvolvedor | [Carlos Menezes](https://github.com/DevUnusual)
+Desenvolvedor e Avaliador | [Filipe Sampaio](https://github.com/filipeas)
+Desenvolvedor | [Leonidas Abreu](https://github.com/leonidasabreu16)
+Desenvolvedor e Avaliador | [Pedro Marques](https://github.com/pedromarquex)
+
+## História planejada para o Sprint
+
+Backlog Item | Atividades | Issues | Pontos | Responsável | Finalizada
+--- | --- | --- | --- | --- | ---
+PB1 - regiões de atendimento | CRUD da função, criar endpoint para acessar CRUD, montar arquivo json das rotas no insomnia | [#1](https://github.com/ES2-UFPI/ecoleta/issues/1), [#2](https://github.com/ES2-UFPI/ecoleta/issues/2), [#3](https://github.com/ES2-UFPI/ecoleta/issues/3) | 6 | [Filipe Sampaio](https://github.com/filipeas), [Carlos Menezes](https://github.com/DevUnusual), [Leonidas Abreu](https://github.com/leonidasabreu16), [Alan Evangelista](https://github.com/alanevangelista) | OK
