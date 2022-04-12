@@ -111,4 +111,16 @@ Desenvolvedor e Avaliador | [Pedro Marques](https://github.com/pedromarquex)
 
 Backlog Item | Atividades | Issues | Pontos | Responsável | Finalizada
 --- | --- | --- | --- | --- | ---
-PB1 - regiões de atendimento | CRUD da função, criar endpoint para acessar CRUD, montar arquivo json das rotas no insomnia | [#1](https://github.com/ES2-UFPI/ecoleta/issues/1), [#2](https://github.com/ES2-UFPI/ecoleta/issues/2), [#3](https://github.com/ES2-UFPI/ecoleta/issues/3) | 6 | [Filipe Sampaio](https://github.com/filipeas), [Carlos Menezes](https://github.com/DevUnusual), [Leonidas Abreu](https://github.com/leonidasabreu16), [Alan Evangelista](https://github.com/alanevangelista) | OK
+PB18 - recolhimento de itens pela empresa | CRUD da funcionalidade |  |  |  | 
+PB18 - recolhimento de itens pela empresa | Montar aquivo JSON das rotas no insomnia |  |  |  | 
+PB18 - recolhimento de itens pela empresa | Aplicar regra de negócio para fazer uma empresa recolher itens descartados pelos clientes |  |  |  | 
+PB18 - recolhimento de itens pela empresa | Aplicar regra de negócio para registrar histórico de resgates |  |  |  | 
+PB18 - recolhimento de itens pela empresa | Implementar tela para resgatar itens de um ponto de coleta |  |  |  | 
+PB18 - recolhimento de itens pela empresa | Implementar tela para listar histórico de resgates |  |  |  | 
+PB19 - descarte de itens pelo cliente | CRUD da funcionalidade |  |  |  | 
+PB19 - descarte de itens pelo cliente | Montar aquivo JSON das rotas no insomnia |  |  |  | 
+PB19 - descarte de itens pelo cliente | Aplicar regra de negócio para fazer um cliente monte uma sacola de descarte de itens e seja inserido em um ponto de coleta |  |  |  | 
+PB19 - descarte de itens pelo cliente | Aplicar regra de negócio para fazer um cliente gere um histórico de sacolas entregues |  |  |  | 
+PB19 - descarte de itens pelo cliente | Aplicar regra de negócio para fazer um cliente visualize um histórico de sacolas entregues |  |  |  | 
+PB19 - descarte de itens pelo cliente | Implementar telas para montar uma sacola de descarte |  |  |  | 
+PB19 - descarte de itens pelo cliente | Implementar telas para visualizar sacolas descartadas |  |  |  | 
