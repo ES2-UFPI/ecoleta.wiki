@@ -111,16 +111,16 @@ Desenvolvedor e Avaliador | [Pedro Marques](https://github.com/pedromarquex)
 
 Backlog Item | Atividades | Issues | Pontos | Responsável | Finalizada
 --- | --- | --- | --- | --- | ---
-PB18 - recolhimento de itens pela empresa | CRUD da funcionalidade |  |  |  | 
-PB18 - recolhimento de itens pela empresa | Montar aquivo JSON das rotas no insomnia |  |  |  | 
-PB18 - recolhimento de itens pela empresa | Aplicar regra de negócio para fazer uma empresa recolher itens descartados pelos clientes |  |  |  | 
-PB18 - recolhimento de itens pela empresa | Aplicar regra de negócio para registrar histórico de resgates |  |  |  | 
-PB18 - recolhimento de itens pela empresa | Implementar tela para resgatar itens de um ponto de coleta |  |  |  | 
-PB18 - recolhimento de itens pela empresa | Implementar tela para listar histórico de resgates |  |  |  | 
-PB19 - descarte de itens pelo cliente | CRUD da funcionalidade |  |  |  | 
-PB19 - descarte de itens pelo cliente | Montar aquivo JSON das rotas no insomnia |  |  |  | 
-PB19 - descarte de itens pelo cliente | Aplicar regra de negócio para fazer um cliente monte uma sacola de descarte de itens e seja inserido em um ponto de coleta |  |  |  | 
-PB19 - descarte de itens pelo cliente | Aplicar regra de negócio para fazer um cliente gere um histórico de sacolas entregues |  |  |  | 
-PB19 - descarte de itens pelo cliente | Aplicar regra de negócio para fazer um cliente visualize um histórico de sacolas entregues |  |  |  | 
-PB19 - descarte de itens pelo cliente | Implementar telas para montar uma sacola de descarte |  |  |  | 
-PB19 - descarte de itens pelo cliente | Implementar telas para visualizar sacolas descartadas |  |  |  | 
+PB18 - recolhimento de itens pela empresa | CRUD da funcionalidade | #43 | 5 |  | 
+PB18 - recolhimento de itens pela empresa | Montar aquivo JSON das rotas no insomnia | #42 | 1 |  | 
+PB18 - recolhimento de itens pela empresa | Aplicar regra de negócio para fazer uma empresa recolher itens descartados pelos clientes | #41 | 5 |  | 
+PB18 - recolhimento de itens pela empresa | Aplicar regra de negócio para registrar histórico de resgates | #40 | 5 |  | 
+PB18 - recolhimento de itens pela empresa | Implementar tela para resgatar itens de um ponto de coleta | #39 | 10 |  | 
+PB18 - recolhimento de itens pela empresa | Implementar tela para listar histórico de resgates | #38 | 10 |  | 
+PB19 - descarte de itens pelo cliente | CRUD da funcionalidade | #37 | 5 |  | 
+PB19 - descarte de itens pelo cliente | Montar aquivo JSON das rotas no insomnia | #36 | 1 |  | 
+PB19 - descarte de itens pelo cliente | Aplicar regra de negócio para fazer um cliente monte uma sacola de descarte de itens e seja inserido em um ponto de coleta | #35 | 5 |  | 
+PB19 - descarte de itens pelo cliente | Aplicar regra de negócio para fazer um cliente gere um histórico de sacolas entregues | #34 | 5 |  | 
+PB19 - descarte de itens pelo cliente | Aplicar regra de negócio para fazer um cliente visualize um histórico de sacolas entregues | #33 | 5 |  | 
+PB19 - descarte de itens pelo cliente | Implementar telas para montar uma sacola de descarte | #32 | 10 |  | 
+PB19 - descarte de itens pelo cliente | Implementar telas para visualizar sacolas descartadas | #31 | 10 |  | 
