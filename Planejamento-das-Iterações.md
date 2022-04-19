@@ -111,6 +111,9 @@ Desenvolvedor e Avaliador | [Pedro Marques](https://github.com/pedromarquex)
 
 Backlog Item | Atividades | Issues | Pontos | Responsável | Finalizada
 --- | --- | --- | --- | --- | ---
+PB1 - regiões de atendimento | Tela para acessar CRUD da função | [#4](https://github.com/ES2-UFPI/ecoleta/issues/4) | 10 | [Carlos Menezes](https://github.com/DevUnusual), [Pedro Marques](https://github.com/pedromarquex) | 
+PB2 - pontos de coleta | Tela para acessar CRUD da função | [#8](https://github.com/ES2-UFPI/ecoleta/issues/8) | 10 | [Carlos Menezes](https://github.com/DevUnusual), [Pedro Marques](https://github.com/pedromarquex) | 
+PB3 - itens de coleta | Tela para acessar CRUD da função | [#12](https://github.com/ES2-UFPI/ecoleta/issues/12) | 10 | [Carlos Menezes](https://github.com/DevUnusual), [Pedro Marques](https://github.com/pedromarquex) | 
 PB18 - recolhimento de itens pela empresa | CRUD da funcionalidade | [#43](https://github.com/ES2-UFPI/ecoleta/issues/43) | 5 | [Filipe Sampaio](https://github.com/filipeas), [Carlos Menezes](https://github.com/DevUnusual), [Alan Evangelista](https://github.com/alanevangelista) | 
 PB18 - recolhimento de itens pela empresa | Montar aquivo JSON das rotas no insomnia | [#42](https://github.com/ES2-UFPI/ecoleta/issues/42) | 1 | [Leonidas Abreu](https://github.com/leonidasabreu16) | 
 PB18 - recolhimento de itens pela empresa | Aplicar regra de negócio para fazer uma empresa recolher itens descartados pelos clientes | [#41](https://github.com/ES2-UFPI/ecoleta/issues/41) | 5 | [Filipe Sampaio](https://github.com/filipeas), [Carlos Menezes](https://github.com/DevUnusual), [Alan Evangelista](https://github.com/alanevangelista) | 
