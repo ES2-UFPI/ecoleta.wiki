@@ -91,11 +91,11 @@ Membro | Desempenho | Avaliação
 
 Descrição | Valor
 --- | ---
-Data de Início | xx/xx/xxxx
+Data de Início | 19/04/2022
 Data de Término | xx/xx/xxxx
 Total de Pontos | xx
 Duração | xx dias
-Líder | A definir
+Líder | [Pedro Marques](https://github.com/pedromarquex)
 
 ## Papéis
 
