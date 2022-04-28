@@ -5,6 +5,7 @@
 Data | Versão | Descrição | Ator
 --- | --- | --- | ---
 22/03/2022 | 0.1.1 | Sprint 1 | [Filipe Sampaio](https://github.com/filipeas)
+19/04/2022 | 0.2.0 | Sprint 2 | [Filipe Sampaio](https://github.com/filipeas)
 
 # 1º Iteração
 ## Informações do Sprint
