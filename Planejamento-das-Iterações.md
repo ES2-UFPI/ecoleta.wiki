@@ -128,3 +128,13 @@ PB19 - descarte de itens pelo cliente | Aplicar regra de negócio para fazer um 
 PB19 - descarte de itens pelo cliente | Aplicar regra de negócio para fazer um cliente visualize um histórico de sacolas entregues | [#33](https://github.com/ES2-UFPI/ecoleta/issues/33) | 5 | [Filipe Sampaio](https://github.com/filipeas), [Carlos Menezes](https://github.com/DevUnusual), [Alan Evangelista](https://github.com/alanevangelista) | OK
 PB19 - descarte de itens pelo cliente | Implementar telas para montar uma sacola de descarte | [#32](https://github.com/ES2-UFPI/ecoleta/issues/32) | 10 | [Pedro Marques](https://github.com/pedromarquex) | 
 PB19 - descarte de itens pelo cliente | Implementar telas para visualizar sacolas descartadas | [#31](https://github.com/ES2-UFPI/ecoleta/issues/31) | 10 | [Pedro Marques](https://github.com/pedromarquex) | OK
+
+## Avaliação do desempenho
+
+Membro | Desempenho | Avaliação
+--- | --- | ---
+[Alan Evangelista](https://github.com/alanevangelista) | Participou em suas atividades de codificãção e estudou sobre as tecnologias usadas | 1
+[Carlos Menezes](https://github.com/DevUnusual) | Participou em suas atividades de codificãção e estudou sobre as tecnologias usadas | 1
+[Filipe Sampaio](https://github.com/filipeas) | Participou em todas as atividades de codificação, planejou as atividades e auxiliou os demais membros nas suas atividades | 1
+[Leonidas Abreu](https://github.com/leonidasabreu16) | Auxiliou na definição das atividades, na organização do imsomnia e estudou sobre as tecnologias usadas | 1
+[Pedro Marques](https://github.com/pedromarquex) | Ajudou a definir as atividades de telas e auxiliou na implementação das telas | 1
