@@ -138,3 +138,54 @@ Membro | Desempenho | Avaliação
 [Filipe Sampaio](https://github.com/filipeas) | Participou em todas as atividades de codificação, planejou as atividades e auxiliou os demais membros nas suas atividades | 1
 [Leonidas Abreu](https://github.com/leonidasabreu16) | Auxiliou na definição das atividades, na organização do imsomnia e estudou sobre as tecnologias usadas | 1
 [Pedro Marques](https://github.com/pedromarquex) | Ajudou a definir as atividades de telas e auxiliou na implementação das telas | 1
+
+## Sprint Review
+
+* O que foi planejado?
+1. Tela para acessar CRUD da função de regiões de atendimento
+2. Tela para acessar CRUD da função de pontos de coleta
+3. Tela para acessar CRUD da função de itens de coleta
+4. CRUD da funcionalidade do recolhimento de itens pela empresa
+5. Atualização das rotas no Insomnia
+6. Aplicar regra de negócio para fazer uma empresa recolher itens descartados pelos clientes
+7. Aplicar regra de negócio para registrar histórico de resgates
+8. *Implementar tela para resgatar itens de um ponto de coleta*
+9. Implementar tela para listar histórico de resgates
+10. CRUD da funcionalidade de descarte de itens pelo cliente
+11. Aplicar regra de negócio para fazer com que um cliente monte uma sacola de descarte de itens e seja inserido em um ponto de coleta
+12. Aplicar regra de negócio para fazer com que um cliente gere um histórico de sacolas entregues
+13. Aplicar regra de negócio para fazer com que um cliente visualize um histórico de sacolas entregues
+14. *Implementar telas para montar uma sacola de descarte*
+15. Implementar telas para visualizar sacolas descartadas
+
+* O que foi feito (implementado)?
+1. Tela para acessar CRUD da função de regiões de atendimento
+2. Tela para acessar CRUD da função de pontos de coleta
+3. Tela para acessar CRUD da função de itens de coleta
+4. CRUD da funcionalidade do recolhimento de itens pela empresa
+5. Atualização das rotas no Insomnia
+6. Aplicar regra de negócio para fazer uma empresa recolher itens descartados pelos clientes
+7. Aplicar regra de negócio para registrar histórico de resgates
+8. Implementar tela para listar histórico de resgates
+9. CRUD da funcionalidade de descarte de itens pelo cliente
+10. Aplicar regra de negócio para fazer com que um cliente monte uma sacola de descarte de itens e seja inserido em um ponto de coleta
+11. Aplicar regra de negócio para fazer com que um cliente gere um histórico de sacolas entregues
+12. Aplicar regra de negócio para fazer com que um cliente visualize um histórico de sacolas entregues
+13. Implementar telas para visualizar sacolas descartadas
+
+* O que está sendo entregue?
+1. Todas as atividades, exceto as issues #32 e #39 (atividades de frontend relacionadas ao sistema de descarte de lixo pelo cliente e recolhimento de lixo pela empresa).
+
+* O que não foi feito?
+1. Implementar tela para resgatar itens de um ponto de coleta
+2. Implementar telas para montar uma sacola de descarte
+
+## Sprint Retrospective
+
+* Problemas
+1. O curto tempo de sprint impossibilitou a implementação completa da sprint 2.
+2. A falta de conhecimento com o React Native impossibilitou a aceleração das implementações das atividades.
+
+* Ações
+1. Estudar e praticar mais o React Native.
+2. Um membro auxiliou nas dificuldades do time, e assim foi possível entregar mais de 95% das atividades propostas para a sprint 2.
