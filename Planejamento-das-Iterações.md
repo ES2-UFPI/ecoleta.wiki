@@ -139,6 +139,16 @@ Membro | Desempenho | Avaliação
 [Leonidas Abreu](https://github.com/leonidasabreu16) | Auxiliou na definição das atividades, na organização do imsomnia e estudou sobre as tecnologias usadas | 1
 [Pedro Marques](https://github.com/pedromarquex) | Ajudou a definir as atividades de telas e auxiliou na implementação das telas | 1
 
+## Tests
+
+Membro | Test | Issue
+--- | --- | ---
+[Alan Evangelista](https://github.com/alanevangelista) | Teste erroCadastrarResgateDeSacolaPendente() | [#62](https://github.com/ES2-UFPI/ecoleta/issues/62)
+[Carlos Menezes](https://github.com/DevUnusual) | Teste cadastrarResgateDeSacolaPendente() | [#62](https://github.com/ES2-UFPI/ecoleta/issues/62)
+[Filipe Sampaio](https://github.com/filipeas) | Todos os testes da aplicação | #62, #13, #7 e #5
+[Leonidas Abreu](https://github.com/leonidasabreu16) | Teste erroCadastrarResgateDeSacolaPendenteSemEmpresa() | [#62](https://github.com/ES2-UFPI/ecoleta/issues/62)
+[Pedro Marques](https://github.com/pedromarquex) | Teste erroCadastrarResgateDeSacolaPendenteSemSacola() | [#62](https://github.com/ES2-UFPI/ecoleta/issues/62)
+
 ## Sprint Review
 
 * O que foi planejado?
