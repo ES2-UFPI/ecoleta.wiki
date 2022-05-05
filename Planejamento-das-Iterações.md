@@ -221,3 +221,17 @@ Desenvolvedor | [Carlos Menezes](https://github.com/DevUnusual)
 Desenvolvedor e Avaliador | [Filipe Sampaio](https://github.com/filipeas)
 Desenvolvedor | [Leonidas Abreu](https://github.com/leonidasabreu16)
 Desenvolvedor e Avaliador | [Pedro Marques](https://github.com/pedromarquex)
+
+## História planejada para o Sprint
+
+Backlog Item | Atividades | Issues | Pontos | Responsável | Finalizada
+--- | --- | --- | --- | --- | ---
+PB9 - sistema de busca de pontos por região |  | [#75](https://github.com/ES2-UFPI/ecoleta/issues/75) | 5 | [Alan Evangelista](https://github.com/alanevangelista), [Carlos Menezes](https://github.com/DevUnusual), [Filipe Sampaio](https://github.com/filipeas), [Leonidas Abreu](https://github.com/leonidasabreu16), [Pedro Marques](https://github.com/pedromarquex) | 
+PB10 - sistema de busca de pontos por item |  | [#74](https://github.com/ES2-UFPI/ecoleta/issues/74) | 5 | [Filipe Sampaio](https://github.com/filipeas) | 
+PB18 - recolhimento de itens pela empresa |  | [#39](https://github.com/ES2-UFPI/ecoleta/issues/39) | 5 | [Alan Evangelista](https://github.com/alanevangelista), [Carlos Menezes](https://github.com/DevUnusual), [Filipe Sampaio](https://github.com/filipeas), [Leonidas Abreu](https://github.com/leonidasabreu16), [Pedro Marques](https://github.com/pedromarquex) | 
+PB18 - recolhimento de itens pela empresa |  | [#69](https://github.com/ES2-UFPI/ecoleta/issues/69) | 5 | [Alan Evangelista](https://github.com/alanevangelista), [Carlos Menezes](https://github.com/DevUnusual), [Filipe Sampaio](https://github.com/filipeas), [Leonidas Abreu](https://github.com/leonidasabreu16), [Pedro Marques](https://github.com/pedromarquex) | 
+PB18 - recolhimento de itens pela empresa |  | [#73](https://github.com/ES2-UFPI/ecoleta/issues/73) | 5 | [Alan Evangelista](https://github.com/alanevangelista), [Carlos Menezes](https://github.com/DevUnusual), [Filipe Sampaio](https://github.com/filipeas), [Leonidas Abreu](https://github.com/leonidasabreu16), [Pedro Marques](https://github.com/pedromarquex) | 
+PB18 - recolhimento de itens pela empresa |  | [#71](https://github.com/ES2-UFPI/ecoleta/issues/71) | 5 | [Alan Evangelista](https://github.com/alanevangelista), [Carlos Menezes](https://github.com/DevUnusual), [Filipe Sampaio](https://github.com/filipeas), [Leonidas Abreu](https://github.com/leonidasabreu16), [Pedro Marques](https://github.com/pedromarquex) | 
+PB18 - recolhimento de itens pela empresa |  | [#72](https://github.com/ES2-UFPI/ecoleta/issues/72) | 5 | [Alan Evangelista](https://github.com/alanevangelista), [Carlos Menezes](https://github.com/DevUnusual), [Filipe Sampaio](https://github.com/filipeas), [Leonidas Abreu](https://github.com/leonidasabreu16), [Pedro Marques](https://github.com/pedromarquex) | 
+PB19 - descarte de itens pelo cliente |  | [#68](https://github.com/ES2-UFPI/ecoleta/issues/68) | 5 | [Alan Evangelista](https://github.com/alanevangelista), [Carlos Menezes](https://github.com/DevUnusual), [Filipe Sampaio](https://github.com/filipeas), [Leonidas Abreu](https://github.com/leonidasabreu16), [Pedro Marques](https://github.com/pedromarquex) | 
+PB19 - descarte de itens pelo cliente |  | [#70](https://github.com/ES2-UFPI/ecoleta/issues/70) | 5 | [Alan Evangelista](https://github.com/alanevangelista), [Carlos Menezes](https://github.com/DevUnusual), [Filipe Sampaio](https://github.com/filipeas), [Leonidas Abreu](https://github.com/leonidasabreu16), [Pedro Marques](https://github.com/pedromarquex) | 
