@@ -6,6 +6,7 @@ Data | Versão | Descrição | Ator
 --- | --- | --- | ---
 22/03/2022 | 0.1.1 | Sprint 1 | [Filipe Sampaio](https://github.com/filipeas)
 19/04/2022 | 0.2.0 | Sprint 2 | [Filipe Sampaio](https://github.com/filipeas)
+05/05/2022 | 0.3.0 | Sprint 3 | [Filipe Sampaio](https://github.com/filipeas)
 
 # 1º Iteração
 ## Informações do Sprint
@@ -199,3 +200,24 @@ Membro | Test | Issue
 * Ações
 1. Estudar e praticar mais o React Native.
 2. Um membro auxiliou nas dificuldades do time, e assim foi possível entregar mais de 95% das atividades propostas para a sprint 2.
+
+# 3º Iteração
+## Informações do Sprint
+
+Descrição | Valor
+--- | ---
+Data de Início | 05/05/2022
+Data de Término | 12/05/2022
+Total de Pontos | 
+Duração | 07 dias
+Líder | [Leonidas Abreu](https://github.com/leonidasabreu16)
+
+## Papéis
+
+Papel | Nome
+--- | ---
+Desenvolvedor | [Alan Evangelista](https://github.com/alanevangelista)
+Desenvolvedor | [Carlos Menezes](https://github.com/DevUnusual)
+Desenvolvedor e Avaliador | [Filipe Sampaio](https://github.com/filipeas)
+Desenvolvedor | [Leonidas Abreu](https://github.com/leonidasabreu16)
+Desenvolvedor e Avaliador | [Pedro Marques](https://github.com/pedromarquex)
