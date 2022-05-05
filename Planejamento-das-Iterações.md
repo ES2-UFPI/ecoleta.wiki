@@ -208,7 +208,7 @@ Descrição | Valor
 --- | ---
 Data de Início | 05/05/2022
 Data de Término | 12/05/2022
-Total de Pontos | 
+Total de Pontos | 45
 Duração | 07 dias
 Líder | [Leonidas Abreu](https://github.com/leonidasabreu16)
 
