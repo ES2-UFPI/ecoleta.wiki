@@ -287,3 +287,11 @@ Membro | Test | Issue
 
 * O que não foi feito?
 1. Todas as implementações foram executadas com sucesso.
+
+## Sprint Retrospective
+
+* Problemas
+1. A falta de conhecimento com o React Native impossibilitou melhorias nas telas e estilização.
+
+* Ações
+1. Estudar e praticar mais o React Native.
