@@ -235,3 +235,55 @@ PB18 - recolhimento de itens pela empresa | Implementar rota para listar sacolas
 PB18 - recolhimento de itens pela empresa | Implementar tela para visualizar sacolas finalizadas para que uma empresa possa escolher a sacola que quer resgatar | [#72](https://github.com/ES2-UFPI/ecoleta/issues/72) | 5 | [Alan Evangelista](https://github.com/alanevangelista), [Carlos Menezes](https://github.com/DevUnusual), [Filipe Sampaio](https://github.com/filipeas), [Leonidas Abreu](https://github.com/leonidasabreu16), [Pedro Marques](https://github.com/pedromarquex) | OK
 PB19 - descarte de itens pelo cliente | Implementar tela para visualizar itens de uma sacola (pendente e finalizada) | [#68](https://github.com/ES2-UFPI/ecoleta/issues/68) | 5 | [Alan Evangelista](https://github.com/alanevangelista), [Carlos Menezes](https://github.com/DevUnusual), [Filipe Sampaio](https://github.com/filipeas), [Leonidas Abreu](https://github.com/leonidasabreu16), [Pedro Marques](https://github.com/pedromarquex) | OK
 PB19 - descarte de itens pelo cliente | Implementar botão para finalizar uma sacola pendente | [#70](https://github.com/ES2-UFPI/ecoleta/issues/70) | 5 | [Alan Evangelista](https://github.com/alanevangelista), [Carlos Menezes](https://github.com/DevUnusual), [Filipe Sampaio](https://github.com/filipeas), [Leonidas Abreu](https://github.com/leonidasabreu16), [Pedro Marques](https://github.com/pedromarquex) | OK
+
+## Avaliação do desempenho
+
+Membro | Desempenho | Avaliação
+--- | --- | ---
+[Alan Evangelista](https://github.com/alanevangelista) | Participou em suas atividades de codificãção e estudou sobre as tecnologias usadas | 1
+[Carlos Menezes](https://github.com/DevUnusual) | Participou em suas atividades de codificãção e estudou sobre as tecnologias usadas | 1
+[Filipe Sampaio](https://github.com/filipeas) | Participou em todas as atividades de codificação, planejou as atividades e auxiliou os demais membros nas suas atividades | 1
+[Leonidas Abreu](https://github.com/leonidasabreu16) | Auxiliou na definição das atividades, na organização do imsomnia e estudou sobre as tecnologias usadas | 1
+[Pedro Marques](https://github.com/pedromarquex) | Ajudou a definir as atividades de telas e auxiliou na implementação das telas | 1
+
+## Tests
+
+Nesse Sprint 3 não executamos nenhum teste, pois todos os testes funcionais planejados nós executamos no Sprint 2. Estamos então replicando a tabela para que seja possível visualizar nas issues os testes que executamos.
+
+Membro | Test | Issue
+--- | --- | ---
+[Alan Evangelista](https://github.com/alanevangelista) | Teste erroCadastrarResgateDeSacolaPendente() | [#62](https://github.com/ES2-UFPI/ecoleta/issues/62)
+[Carlos Menezes](https://github.com/DevUnusual) | Teste cadastrarResgateDeSacolaPendente() | [#62](https://github.com/ES2-UFPI/ecoleta/issues/62)
+[Filipe Sampaio](https://github.com/filipeas) | Todos os testes da aplicação | #62, #13, #7 e #5
+[Leonidas Abreu](https://github.com/leonidasabreu16) | Teste erroCadastrarResgateDeSacolaPendenteSemEmpresa() | [#62](https://github.com/ES2-UFPI/ecoleta/issues/62)
+[Pedro Marques](https://github.com/pedromarquex) | Teste erroCadastrarResgateDeSacolaPendenteSemSacola() | [#62](https://github.com/ES2-UFPI/ecoleta/issues/62)
+
+## Sprint Review
+
+* O que foi planejado?
+1. Implementar busca de pontos de coleta por item na tela de regiões.
+2. Implementar rota para buscar pontos de coleta por item digitado.
+3. Implementar tela para resgatar sacolas de um ponto de coleta.
+4. Implementar tela para visualizar itens de uma sacola resgatada (pendente e finalizada).
+5. Implementar botão para realizar resgate de uma sacola.
+6. Implementar rota para listar sacolas finalizadas de um ponto de coleta.
+7. Implementar tela para visualizar sacolas finalizadas para que uma empresa possa escolher a sacola que quer resgatar.
+8. Implementar tela para visualizar itens de uma sacola (pendente e finalizada).
+9. Implementar botão para finalizar uma sacola pendente.
+
+* O que foi feito (implementado)?
+1. Implementar busca de pontos de coleta por item na tela de regiões.
+2. Implementar rota para buscar pontos de coleta por item digitado.
+3. Implementar tela para resgatar sacolas de um ponto de coleta.
+4. Implementar tela para visualizar itens de uma sacola resgatada (pendente e finalizada).
+5. Implementar botão para realizar resgate de uma sacola.
+6. Implementar rota para listar sacolas finalizadas de um ponto de coleta.
+7. Implementar tela para visualizar sacolas finalizadas para que uma empresa possa escolher a sacola que quer resgatar.
+8. Implementar tela para visualizar itens de uma sacola (pendente e finalizada).
+9. Implementar botão para finalizar uma sacola pendente.
+
+* O que está sendo entregue?
+1. Todas as atividades da Sprint 3 que foi planejada, juntamente com deploys e builds para visualização do protótipo.
+
+* O que não foi feito?
+1. Todas as implementações foram executadas com sucesso.
