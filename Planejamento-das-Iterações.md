@@ -254,7 +254,7 @@ Membro | Test | Issue
 --- | --- | ---
 [Alan Evangelista](https://github.com/alanevangelista) | Teste erroCadastrarResgateDeSacolaPendente() | [#62](https://github.com/ES2-UFPI/ecoleta/issues/62)
 [Carlos Menezes](https://github.com/DevUnusual) | Teste cadastrarResgateDeSacolaPendente() | [#62](https://github.com/ES2-UFPI/ecoleta/issues/62)
-[Filipe Sampaio](https://github.com/filipeas) | Todos os testes da aplicação | #62, #13, #7 e #5
+[Filipe Sampaio](https://github.com/filipeas) | Todos os testes da aplicação | [#62](https://github.com/ES2-UFPI/ecoleta/issues/62), [#13](https://github.com/ES2-UFPI/ecoleta/issues/13), [#7](https://github.com/ES2-UFPI/ecoleta/issues/7) e [#5](https://github.com/ES2-UFPI/ecoleta/issues/5)
 [Leonidas Abreu](https://github.com/leonidasabreu16) | Teste erroCadastrarResgateDeSacolaPendenteSemEmpresa() | [#62](https://github.com/ES2-UFPI/ecoleta/issues/62)
 [Pedro Marques](https://github.com/pedromarquex) | Teste erroCadastrarResgateDeSacolaPendenteSemSacola() | [#62](https://github.com/ES2-UFPI/ecoleta/issues/62)
 
